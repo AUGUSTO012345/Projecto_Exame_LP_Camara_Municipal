@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MySql.Data" Version="9.7.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Forms\FrmLicencas.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\FrmLogin.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\FrmMunicipes.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\FrmPedidos.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\FrmPrincipal.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\FrmReclamacoes.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\FrmRelatorios.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\FrmServicos.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\FrmTaxas.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\*.Designer.cs">
+      <DependentUpon>$([System.String]::Copy('%(Filename)').Replace('.Designer','')).cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+</Project>

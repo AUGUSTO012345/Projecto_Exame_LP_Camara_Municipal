@@ -1,0 +1,29 @@
+Docente!
+Para facilitar o processo de avaliação do nosso projecto no seu computador, fizemos questão de preparar este pequeno guia passo-a-passo. Tentámos deixar tudo o mais simples e direto possível para que não perca tempo com as configurações complexas.
+
+Basta o Docente abrir o MVS, e abrir a solução: SGCamaraMunicipalGrupo27.slnx
+
+Como o nosso sistema trabalha com dados reais e relacionamentos (ADO.NET), precisamos que a base de dados esteja ligada no seu computador.
+1. Abra o seu XAMPP Control Panel.
+2. Clique em "Start" na linha do MySQL (e também no Apache, se quiser usar o phpMyAdmin).
+3. Abra o seu navegador (Chrome/Edge) e vá a: http://localhost/phpmyadmin
+4. No menu superior, clique em "Importar" (Import).
+5. Clique em "Escolher ficheiro" e seleccione o ficheiro "gestao_camara.sql" que enviámos junto com este projecto.
+6. Clique no botão "Executar" lá em baixo. 
+Pronto! A base de dados "gestao_camara" foi criada com todas as tabelas e o utilizador de teste já está lá dentro.
+
+O projecto foi desenvolvido com a arquitectura mais moderna (C# com .NET 10), por isso a organização das pastas é muito limpa. Abra a pasta do nosso projecto. Dê um duplo clique no ficheiro verde chamado "SGCamaraMunicipalGrupo27.csproj". O Visual Studio vai abrir directamente na nossa solução. Pode navegar pelas nossas camadas à direita no Solution Explorer (Models, BLL, DAL, Forms).
+
+A conexão à base de dados que criámos (DAL\ConexaoBD.cs) já está apontada automaticamente para o "localhost" do seu XAMPP (sem palavra-passe no root), então:
+Clique no botão "Start" (Iniciar) no topo do Visual Studio.
+Quando a tela de Login aparecer, use as credenciais de teste que preparámos para si:
+   - Nome de Utilizador: user
+   - Palavra-passe: 1234
+   - Clique em ENTRAR.
+
+E já está! Estará dentro do Dashboard principal onde pode testar a inserção de Munícipes, gerar Licenças, Taxas e consultar os Relatórios.
+
+Esperamos que o sistema vá ao encontro das suas expectativas e dos requisitos da disciplina de LPVIII. 
+
+Com os melhores cumprimentos,
+Os integrantes do Grupo 27.

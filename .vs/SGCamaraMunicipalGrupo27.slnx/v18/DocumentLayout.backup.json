@@ -1,0 +1,620 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\dal\\conexaobd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:dal\\conexaobd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\models\\licenca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:models\\licenca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\gestao_camara.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:gestao_camara.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\forms\\frmlicencas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:forms\\frmlicencas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\interfaces\\iprocessavel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:interfaces\\iprocessavel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\models\\utilizador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:models\\utilizador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\models\\servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:models\\servico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\models\\processomunicipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:models\\processomunicipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\models\\municipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:models\\municipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\exceptions\\prazolegalexcedidoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:exceptions\\prazolegalexcedidoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\exceptions\\pedidojasubmetidoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:exceptions\\pedidojasubmetidoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\dal\\reclamacaodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:dal\\reclamacaodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\dal\\pedidodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:dal\\pedidodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\dal\\municipedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:dal\\municipedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\dal\\licencadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:dal\\licencadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\bll\\taxabll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:bll\\taxabll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\bll\\servicobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:bll\\servicobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\bll\\reclamacaobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:bll\\reclamacaobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\bll\\pedidobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:bll\\pedidobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\bll\\municipebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:bll\\municipebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\bll\\loginbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:bll\\loginbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\bll\\licencabll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:bll\\licencabll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\forms\\frmmunicipes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:forms\\frmmunicipes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\models\\reclamacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:models\\reclamacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\sgcamaramunicipalgrupo27.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:sgcamaramunicipalgrupo27.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\forms\\frmlicencas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:forms\\frmlicencas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\forms\\frmrelatorios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:forms\\frmrelatorios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\forms\\frmservicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:forms\\frmservicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\forms\\frmtaxas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:forms\\frmtaxas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\forms\\frmtaxas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:forms\\frmtaxas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|c:\\users\\hp\\documents\\gestao_camara\\sgcamaramunicipalgrupo27\\forms\\frmservicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:forms\\frmservicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\forms\\frmreclamacoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:forms\\frmreclamacoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\forms\\frmpedidos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5615E1A4-551B-6587-B74E-0140449EFA26}|SGCamaraMunicipalGrupo27.csproj|solutionrelative:forms\\frmpedidos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "gestao_camara.sql",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\gestao_camara.sql",
+              "RelativeDocumentMoniker": "gestao_camara.sql",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\gestao_camara.sql",
+              "RelativeToolTip": "gestao_camara.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-20T16:17:39.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "Models\\Enums.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Enums.cs",
+              "RelativeToolTip": "Models\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:33:00.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Licenca.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Licenca.cs",
+              "RelativeDocumentMoniker": "Models\\Licenca.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Licenca.cs",
+              "RelativeToolTip": "Models\\Licenca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:33:24.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConexaoBD.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\DAL\\ConexaoBD.cs",
+              "RelativeDocumentMoniker": "DAL\\ConexaoBD.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\DAL\\ConexaoBD.cs",
+              "RelativeToolTip": "DAL\\ConexaoBD.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:32:10.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProcessavel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Interfaces\\IProcessavel.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IProcessavel.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Interfaces\\IProcessavel.cs",
+              "RelativeToolTip": "Interfaces\\IProcessavel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:33:58.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmLicencas.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmLicencas.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmLicencas.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmLicencas.cs [Projeto]",
+              "RelativeToolTip": "Forms\\FrmLicencas.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:03:12.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Municipe.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Municipe.cs",
+              "RelativeDocumentMoniker": "Models\\Municipe.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Municipe.cs",
+              "RelativeToolTip": "Models\\Municipe.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:34:11.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Utilizador.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Utilizador.cs",
+              "RelativeDocumentMoniker": "Models\\Utilizador.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Utilizador.cs",
+              "RelativeToolTip": "Models\\Utilizador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:34:53.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Servico.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Servico.cs",
+              "RelativeDocumentMoniker": "Models\\Servico.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Servico.cs",
+              "RelativeToolTip": "Models\\Servico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:34:47.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProcessoMunicipal.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\ProcessoMunicipal.cs",
+              "RelativeDocumentMoniker": "Models\\ProcessoMunicipal.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\ProcessoMunicipal.cs",
+              "RelativeToolTip": "Models\\ProcessoMunicipal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:33:59.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Pedido.cs",
+              "RelativeToolTip": "Models\\Pedido.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:33:39.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PrazoLegalExcedidoException.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Exceptions\\PrazoLegalExcedidoException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\PrazoLegalExcedidoException.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Exceptions\\PrazoLegalExcedidoException.cs",
+              "RelativeToolTip": "Exceptions\\PrazoLegalExcedidoException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:33:51.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PedidoJaSubmetidoException.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Exceptions\\PedidoJaSubmetidoException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\PedidoJaSubmetidoException.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Exceptions\\PedidoJaSubmetidoException.cs",
+              "RelativeToolTip": "Exceptions\\PedidoJaSubmetidoException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:33:46.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReclamacaoDAL.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\DAL\\ReclamacaoDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\ReclamacaoDAL.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\DAL\\ReclamacaoDAL.cs",
+              "RelativeToolTip": "DAL\\ReclamacaoDAL.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAowAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:33:26.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PedidoDAL.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\DAL\\PedidoDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\PedidoDAL.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\DAL\\PedidoDAL.cs",
+              "RelativeToolTip": "DAL\\PedidoDAL.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAowG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:33:11.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MunicipeDAL.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\DAL\\MunicipeDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\MunicipeDAL.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\DAL\\MunicipeDAL.cs",
+              "RelativeToolTip": "DAL\\MunicipeDAL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:32:42.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LicencaDAL.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\DAL\\LicencaDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\LicencaDAL.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\DAL\\LicencaDAL.cs",
+              "RelativeToolTip": "DAL\\LicencaDAL.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:32:15.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TaxaBLL.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\TaxaBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\TaxaBLL.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\TaxaBLL.cs",
+              "RelativeToolTip": "BLL\\TaxaBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:31:53.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ServicoBLL.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\ServicoBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\ServicoBLL.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\ServicoBLL.cs",
+              "RelativeToolTip": "BLL\\ServicoBLL.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowCoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:31:39.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReclamacaoBLL.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\ReclamacaoBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\ReclamacaoBLL.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\ReclamacaoBLL.cs",
+              "RelativeToolTip": "BLL\\ReclamacaoBLL.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:31:24.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PedidoBLL.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\PedidoBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\PedidoBLL.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\PedidoBLL.cs",
+              "RelativeToolTip": "BLL\\PedidoBLL.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:30:59.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MunicipeBLL.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\MunicipeBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\MunicipeBLL.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\MunicipeBLL.cs",
+              "RelativeToolTip": "BLL\\MunicipeBLL.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA7wC4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:30:12.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LoginBLL.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\LoginBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\LoginBLL.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\LoginBLL.cs",
+              "RelativeToolTip": "BLL\\LoginBLL.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:29:54.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LicencaBLL.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\LicencaBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\LicencaBLL.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\BLL\\LicencaBLL.cs",
+              "RelativeToolTip": "BLL\\LicencaBLL.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T22:29:33.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FrmMunicipes.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmMunicipes.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmMunicipes.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmMunicipes.cs [Projeto]",
+              "RelativeToolTip": "Forms\\FrmMunicipes.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T21:27:58.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FrmLogin.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmLogin.cs [Projeto]",
+              "RelativeToolTip": "Forms\\FrmLogin.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:07:45.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FrmPrincipal.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmPrincipal.cs [Projeto]",
+              "RelativeToolTip": "Forms\\FrmPrincipal.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T22:54:44.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Reclamacao.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Reclamacao.cs",
+              "RelativeDocumentMoniker": "Models\\Reclamacao.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Reclamacao.cs",
+              "RelativeToolTip": "Models\\Reclamacao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:34:03.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SGCamaraMunicipalGrupo27.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\SGCamaraMunicipalGrupo27.csproj",
+              "RelativeDocumentMoniker": "SGCamaraMunicipalGrupo27.csproj",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\SGCamaraMunicipalGrupo27.csproj",
+              "RelativeToolTip": "SGCamaraMunicipalGrupo27.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-16T23:42:03.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FrmLicencas.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmLicencas.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmLicencas.Designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmLicencas.Designer.cs",
+              "RelativeToolTip": "Forms\\FrmLicencas.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T10:41:52.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Interfaces.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Interfaces.cs",
+              "RelativeDocumentMoniker": "Models\\Interfaces.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Models\\Interfaces.cs",
+              "RelativeToolTip": "Models\\Interfaces.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:33:19.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FrmRelatorios.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmRelatorios.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmRelatorios.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmRelatorios.cs [Projeto]",
+              "RelativeToolTip": "Forms\\FrmRelatorios.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:14:25.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FrmServicos.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmServicos.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmServicos.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmServicos.cs [Projeto]",
+              "RelativeToolTip": "Forms\\FrmServicos.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:14:57.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FrmTaxas.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmTaxas.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmTaxas.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmTaxas.cs [Projeto]",
+              "RelativeToolTip": "Forms\\FrmTaxas.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:17:20.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FrmTaxas.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmTaxas.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmTaxas.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmTaxas.cs",
+              "RelativeToolTip": "Forms\\FrmTaxas.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAmwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:18:23.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FrmServicos.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmServicos.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmServicos.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmServicos.cs",
+              "RelativeToolTip": "Forms\\FrmServicos.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAmwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:15:31.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FrmReclamacoes.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmReclamacoes.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmReclamacoes.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmReclamacoes.cs [Projeto]",
+              "RelativeToolTip": "Forms\\FrmReclamacoes.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:13:42.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FrmPedidos.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmPedidos.cs",
+              "RelativeDocumentMoniker": "Forms\\FrmPedidos.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\gestao_camara\\SGCamaraMunicipalGrupo27\\Forms\\FrmPedidos.cs [Projeto]",
+              "RelativeToolTip": "Forms\\FrmPedidos.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:11:54.899Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
